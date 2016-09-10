@@ -1,5 +1,5 @@
-THE INTERNET OF WIND MANIFESTO
-------------------------------
+THE INTERNET OF WIND MANIFESTO (working copy)
+---------------------------------------------
 
 We are a global movement united by the belief that the wind sector is driving and is crucial for the whole energy industry. We are convinced that actually a false competition dilemma around data sharing is blocking the natural evolution of the entire industry.
 
@@ -45,18 +45,23 @@ These are the open standards we advocate for, with minimal bureaucracy and drive
 We believe that the wind industry is sorely lacking these aspects, and the moment to promote this renovation has already come.
 
 [IETF-TAO] https://www.ietf.org/tao.html
+
 [ITU-T] http://www.itu.int/en/ITU-T/ipr/Pages/open.aspx
 
 AUTHORS
 -------
 
-The first version of the ‘Internet of wind manifesto’ has been written by a group of young professionals from southern Italy, listed here under. We want to live in a better world and every day we work to build it. We were born in a country where we were given the opportunity to be well prepared and researched in our sectors but traditional methods created barriers in respect to technological innovation. We demand redemption in the name of meritocracy.
+The first draft (ver 0.1) of the ‘Internet of wind manifesto’ has been written by a group of young professionals from southern Italy, listed here under. We want to live in a better world and every day we work to build it. We were born in a country where we were given the opportunity to be well prepared and researched in our sectors but traditional methods created barriers in respect to technological innovation. We demand redemption in the name of meritocracy.
 
 Francesco Paraggio, Environmental Engineer, WindStack IVS
+
 Giuseppe Aceto, IT Engineer, WindStack IVS, NM-2 srl
+
 Andrea Paraggio, UX Designer, WindStack IVS, Healthware International
 
+
 (c) 2016 internetofwind.org contributors
+
 Please find the list of contributors at this link: http://internetofwind.org/contributors.txt
 
 This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License [http://creativecommons.org/licenses/by-sa/4.0/]
