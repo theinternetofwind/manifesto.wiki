@@ -1,4 +1,5 @@
 THE INTERNET OF WIND MANIFESTO
+------------------------------
 
 We are a global movement united by the belief that the wind sector is driving and is crucial for the whole energy industry. We are convinced that actually a false competition dilemma around data sharing is blocking the natural evolution of the entire industry.
 
@@ -14,6 +15,7 @@ In order to do this, we need to burst the wind data confidentiality bubble and b
 
 
 THE WIND DATA CONFIDENTIALITY BUBBLE
+------------------------------------
 
 A bubble is a layer between you and the outside world distorting your vision. It can become so large that it shuts out your sight. At the same time it is so easy to dissolve.
 
@@ -25,7 +27,7 @@ We believe that showing our mistakes is a treasure for the whole sector.
 
 
 BUILDING AN OPEN COMMON LANGUAGE
-
+--------------------------------
 We do not want to reinvent the wheel. We just want to publicly discuss and build shared foundations for this new world.
 
 This is only possible by developing open source platforms and open standards as an alternative to the myriad of proprietary hardware and software platforms developed by all the big players.
@@ -44,9 +46,9 @@ We believe that the wind industry is sorely lacking these aspects, and the momen
 
 [IETF-TAO] https://www.ietf.org/tao.html
 [ITU-T] http://www.itu.int/en/ITU-T/ipr/Pages/open.aspx
-------------------------------------------
 
 AUTHORS
+-------
 
 The first version of the ‘Internet of wind manifesto’ has been written by a group of young professionals from southern Italy, listed here under. We want to live in a better world and every day we work to build it. We were born in a country where we were given the opportunity to be well prepared and researched in our sectors but traditional methods created barriers in respect to technological innovation. We demand redemption in the name of meritocracy.
 
