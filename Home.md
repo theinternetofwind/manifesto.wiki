@@ -6,6 +6,6 @@ Last manifesto version 0.1
 
 Manifesto website is [here](http://internetofwind.org).
 
-Manifesto last version [here](manifestowiki).
+Manifesto last version [here](Internet-of-Wind-Manifesto).
 
 
