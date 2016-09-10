@@ -34,7 +34,7 @@ This is only possible by developing open source platforms and open standards as 
 
 Several definitions of “open standard” exist, often neglecting the conditions that the user must undergo to read and to implement it, for example mentioning the possibility of "reasonable terms and conditions" [ITU-T].
 
-We do not consider "reasonable" a fee that could be up hundreds of US$ per person reading the single document. Furthermore, a "reasonable" participation fee for discussing  the standards that can amount up to thousands of US$ per year is not ffeasible in our opinion. In addition, the "reasonable conditions" of usage mean that copying and sharing the standard definition is forbidden, which is contrary to our believes.
+We do not consider "reasonable" a fee that could be up hundreds of US$ per person reading the single document. Furthermore, a "reasonable" participation fee for discussing  the standards that can amount up to thousands of US$ per year is not feasible in our opinion. In addition, the "reasonable conditions" of usage mean that copying and sharing the standard definition is forbidden, which is contrary to our believes.
 
 Our idea of "open" is much more similar to what the Internet Engineering Task Force (IETF) has been doing since 1986 [IETF-TAO]: allowing the widest freedom in accessing both the standards and the discussions for their definition. You can download and freely distribute the standard, and simply join a mailing list to participate in its definition, all without fees.
 
