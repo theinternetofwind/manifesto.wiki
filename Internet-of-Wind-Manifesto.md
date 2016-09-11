@@ -1,7 +1,7 @@
 THE INTERNET OF WIND MANIFESTO (working copy)
 ---------------------------------------------
 
-We are a global movement united by the belief that the wind sector is driving and is crucial for the whole energy industry. We are convinced that actually a false competition dilemma around data sharing is blocking the natural evolution of the entire industry.
+We are a global movement united by the belief that the wind sector is driving and is crucial for the whole energy industry. We are convinced that a false competition dilemma around data sharing is blocking the natural evolution of the entire industry.
 
 We believe that
 - In the near future wind turbines will be smart, connected and able to talk the same language as people.
