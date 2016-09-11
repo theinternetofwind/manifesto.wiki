@@ -2,6 +2,20 @@ The Internet of Wind Manifesto is a collaborative artwork licensed under [Creati
 
 If you want to partecipate to the writing of the manifesto please send us an [email](mailto:hello@internetofwind.org).
 
+# Collaborative roadmap
+
+## 1 Draft [Publication date 11/09/2016]
+We are currently in the first phase. We wrote a draft of the document and submitted to all the people that inspired us asking for their contribution and comments.
+
+## 2 Contribution [until consensus]
+In this phase starting from the publication of the draft we gather comments and contributions to enrich the manifesto until rough consensus.
+
+## 3 Publication, signing and testimonials.
+
+Once the rough consensus is reached we will open to the public the possibility of signing the manifesto. Further everybody in the working group can ask for testimonial to the people inspired them.
+ 
+We are currently going start the phase 2. 
+
 Last manifesto version 0.1
 
 Manifesto website is [here](http://internetofwind.org).
