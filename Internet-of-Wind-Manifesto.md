@@ -17,13 +17,15 @@ In order to do this, we need to burst the wind data confidentiality bubble and b
 THE WIND DATA CONFIDENTIALITY BUBBLE
 ------------------------------------
 
-A bubble is a layer between you and the outside world distorting your vision. It can become so large that it shuts out your sight. At the same time it is so easy to dissolve.
+A bubble is a layer between you and the outside world, distorting your vision. It can become so thick that it shuts out your sight. At the same time it is so easy to dissolve.
 
-In wind energy there is a huge misunderstanding about data sharing. We mean the sharing of any kind of data output by wind turbines Ex. Scada data, Rotor health monitoring, Continuous monitoring of vibrations, Structural health monitoring, etc
+In wind energy there is a huge misunderstanding about data sharing. We mean the sharing of any kind of data output by wind turbines e.g. SCADA data, Rotor health monitoring, Continuous monitoring of vibrations, Structural health monitoring, etc.
 
-Is there any reason not to share this data? We interviewed dozens of people within this industry and no one gave us a clear reason. Most of them just said "You simply do not give away proprietary data". Some of them were just afraid to show their mistakes in wind farm management.
+Is there any reason not to share this data? 
 
-We believe that showing our mistakes is a treasure for the whole sector.
+We interviewed dozens of people within this industry and no one gave us a clear reason. Most of them just said "You simply do not give away proprietary data". Some of them were just afraid to show their mistakes in wind farm management.
+
+We believe that showing our mistakes is a treasure for the whole sector. This is one of the reasons that moved us to write the Internet of Wind Manifesto.
 
 
 BUILDING AN OPEN COMMON LANGUAGE
@@ -42,7 +44,7 @@ These are the open standards we advocate for, with minimal bureaucracy and drive
 
 "We reject kings, presidents and voting. We believe in rough consensus and running code" (David Clark, about IETF).
 
-We believe that the wind industry is sorely lacking these aspects, and the moment to promote this renovation has already come.
+We believe that the wind industry is sorely lacking these aspects, and the moment to promote this renovation has already come. This is one of the reasons that moved us to write the Internet of Wind Manifesto.
 
 [IETF-TAO] https://www.ietf.org/tao.html
 
@@ -51,7 +53,7 @@ We believe that the wind industry is sorely lacking these aspects, and the momen
 AUTHORS
 -------
 
-The first draft (ver 0.1) of the ‘Internet of wind manifesto’ has been written by a group of young professionals from southern Italy, listed here under. We want to live in a better world and every day we work to build it. We were born in a country where we were given the opportunity to be well prepared and researched in our sectors but traditional methods created barriers in respect to technological innovation. We demand redemption in the name of meritocracy.
+We want to live in a better world and every day we work to build it. 
 
 Francesco Paraggio, Environmental Engineer, WindStack IVS
 
