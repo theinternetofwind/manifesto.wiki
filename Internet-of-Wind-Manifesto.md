@@ -55,6 +55,8 @@ AUTHORS
 
 We want to live in a better world and every day we work to build it. 
 
+If you are reading this document is because you inspired us and helped us to be here. We asked your contribution and we look forward to have your face here together with ours.
+
 Francesco Paraggio, Environmental Engineer, WindStack IVS
 
 Giuseppe Aceto, IT Engineer, WindStack IVS, NM-2 srl
