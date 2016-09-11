@@ -16,7 +16,7 @@ Once the rough consensus is reached we will open to the public the possibility o
 
 ## Current Status
  
-We are currently going start the phase 2. 
+We are currently started the phase 2. 
 
 Last manifesto version 0.1
 
