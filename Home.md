@@ -13,6 +13,8 @@ In this phase starting from the publication of the draft we gather comments and 
 ## 3 Publication, signing and testimonials.
 
 Once the rough consensus is reached we will open to the public the possibility of signing the manifesto. Further everybody in the working group can ask for testimonial to the people inspired them.
+
+## Current Status
  
 We are currently going start the phase 2. 
 
