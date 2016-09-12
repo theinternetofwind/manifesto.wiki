@@ -9,9 +9,11 @@ We wrote a draft of the document and submitted to all the people that inspired u
 
 ## 2 Contribution [until consensus]
 In this phase starting from the publication of the draft we gather comments and contributions to enrich the manifesto until rough consensus.
+Decision to be taken:
+* Final version of the manifesto
+* Draft and licenses for the open standard
 
 ## 3 Publication, signing and testimonials.
-
 Once the rough consensus is reached we will open to the public the possibility of signing the manifesto.
 Furthermore everybody in the working group can ask for testimonials to the people that inspired them.
 
